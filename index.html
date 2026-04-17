@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DevOps Pipeline</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #e2e8f0;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      text-align: center;
+      padding: 40px;
+      border-radius: 12px;
+      background: #1e293b;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #94a3b8;
+    }
+
+    .tag {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #38bdf8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>🚀 CI/CD Pipeline Running</h1>
+    <p>Your app is successfully deployed using Jenkins, Docker & Kubernetes</p>
+    <div class="tag">Build Version: <span id="version">Loading...</span></div>
+  </div>
+
+  <script>
+    document.getElementById("version").innerText =
+      "v" + (Math.floor(Math.random() * 100) + 1);
+  </script>
+
+</body>
+</html>
